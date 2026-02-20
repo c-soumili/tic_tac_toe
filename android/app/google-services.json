@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "638568360576",
+    "project_id": "tic-tac-toe-dcf71",
+    "storage_bucket": "tic-tac-toe-dcf71.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:638568360576:android:5b5a9ffc9e038ffd669465",
+        "android_client_info": {
+          "package_name": "com.example.tic_tac_toe"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBRfxXhLTUsmMehACHtGj79OR2_HgaJS_I"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
